@@ -1,0 +1,6 @@
+{
+  "name": "اردو شاعری",
+  "description": "2000 Urdu Shayari collection with a grand finale couplet in the name of Qamar Zaman (قمر زمان).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
